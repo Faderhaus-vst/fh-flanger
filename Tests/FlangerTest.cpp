@@ -156,7 +156,7 @@ int main()
         auto x = sine (1000.0, 3.0, sr, juce::Decibels::decibelsToGain (-18.0f));
         run (*dsp, x, s);
         const float gL = rmsDb (x, 96000, 48000, 0) + 21.0103f, gR = rmsDb (x, 96000, 48000, 1) + 21.0103f;
-        r.check (gL < 1.0f && gR < 1.0f, "Standardwerte: Pegel L " + fmt (gL, 1) + " / R " + fmt (gR, 1) + " dB (kHs -1,6 dB)");
+        r.check (gL < 1.0f && gR < 1.0f, "Standardwerte: Pegel L " + fmt (gL, 1) + " / R " + fmt (gR, 1) + " dB (Referenz -1,6 dB)");
     }
 
     // Offset 0 und Spread 0: links und rechts identisch; Spread 100 %: verschieden
